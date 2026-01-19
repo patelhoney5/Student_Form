@@ -1,0 +1,16 @@
+body{
+    background-color: rgb(245, 169, 181);
+    display: block;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+table td button.edit{
+    background-color:rgb(248, 218, 172) ;
+}
+
+table td button.delete{
+    margin-left: 5px;
+    background-color:rgb(250, 149, 149) ;
+}

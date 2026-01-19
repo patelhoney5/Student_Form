@@ -1,0 +1,48 @@
+body{
+    background: #f5c6d6;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+form{
+  width: 400px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h2{
+   text-align: center;
+}
+
+.field{
+  margin-bottom: 3px;
+}
+
+label{
+  display: inline-block;
+  width: 200px;
+  margin-bottom: 5px;
+}
+
+input,select{
+  padding: 6px;
+  margin-bottom: 10px;
+}
+
+button{
+  padding: 8px 15px;
+  cursor: pointer;
+  background-color: rgb(193, 193, 251);
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+button:hover{
+    background-color: rgb(215, 215, 243);
+}
